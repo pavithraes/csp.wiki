@@ -1,9 +1,9 @@
 **[Home](Home)**
 
-**Getting Started**
+**Get Started (Tutorials)**
 
 * [Installation](Installation)
-* [Fundamentals](Fundamentals)
+* [First steps](Basics)
 * Nodes and Graphs
 * Adapters
 
@@ -14,7 +14,7 @@
 * Stats Nodes
 * Caching
 
-**How-tos**
+**How-to guides**
 
 * Use Statistical Nodes
 * Use Adapters
@@ -25,20 +25,20 @@
 
 **References**
 
-* API ReferencesE
+* API References:
   * [Basic Nodes](API:-Base-Adapters)
-  * [Basic **Adapters**](API:-Base-Adapters)
+  * [Basic Adapters](API:-Base-Adapters)
   * [Math and Logic Nodes](API:-Math-and-Logic-Nodes)
   * [Statistical Nodes](API:-Statistical-Nodes)
   * [Functional Methods](API:-Functional-Methods)
   * [Adapters (Kafka, Parquet, DBReader)](API:-Adapters)
-* Examples
-* Changelog
-* Glossary
+* [Examples](Examples)
+* [Glossary of Terms](Glosarry)
+* [Release Notes](Release-Notes)
 
 **Developer Guide**
 
 * Contributing
 * Development Setup
 * Release Process (for maintainers)
-* Project Roadmap
+* [Roadmap](Roadmap)
