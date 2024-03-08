@@ -1,8 +1,9 @@
-**[Home](Home.md)**
+**[Home](Home)**
 
 **Getting Started**
 
-* Fundamentals
+* [Installation](Installation)
+* [Fundamentals](Fundamentals)
 * Nodes and Graphs
 * Adapters
 
@@ -19,12 +20,18 @@
 * Use Adapters
 * Add Cycles in Graphs
 * Create Dynamic Graphs
-* Write Adapters
+* [Write Adapters](Write-IO-Adapters)
 * Profile your code
 
 **References**
 
-* API Reference
+* API ReferencesE
+  * [Basic Nodes](API:-Base-Adapters)
+  * [Basic **Adapters**](API:-Base-Adapters)
+  * [Math and Logic Nodes](API:-Math-and-Logic-Nodes)
+  * [Statistical Nodes](API:-Statistical-Nodes)
+  * [Functional Methods](API:-Functional-Methods)
+  * [Adapters (Kafka, Parquet, DBReader)](API:-Adapters)
 * Examples
 * Changelog
 * Glossary
