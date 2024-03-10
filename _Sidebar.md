@@ -33,12 +33,13 @@ Notes for editors:
 
 **References**
 
-* [Basic Nodes API](API:-Base-Adapters)
-* [Basic Adapters API](Base-Adapters-API)
-* [Math and Logic Nodes API](API:-Math-and-Logic-Nodes)
-* [Statistical Nodes API](API:-Statistical-Nodes)
-* [Functional Methods API](API:-Functional-Methods)
-* [Adapters (Kafka, Parquet, DBReader) API](API:-Adapters)
+* API Reference
+  * [Basic Nodes API](Base-Adapters-API)
+  * [Basic Adapters API](Base-Adapters-API)
+  * [Math and Logic Nodes API](Math-and-Logic-Nodes-API)
+  * [Statistical Nodes API](Statistical-Nodes-API)
+  * [Functional Methods API](Functional-Methods-API)
+  * [Adapters (Kafka, Parquet, DBReader) API](Adapters-API)
 * [Examples](Examples)
 * [Glossary of Terms](Glosarry)
 * [Release Notes](Release-Notes)
