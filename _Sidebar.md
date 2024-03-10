@@ -34,7 +34,7 @@ Notes for editors:
 **References**
 
 * [Basic Nodes API](API:-Base-Adapters)
-* [Basic Adapters API](API:-Base-Adapters)
+* [Basic Adapters API](Base-Adapters-API)
 * [Math and Logic Nodes API](API:-Math-and-Logic-Nodes)
 * [Statistical Nodes API](API:-Statistical-Nodes)
 * [Functional Methods API](API:-Functional-Methods)
