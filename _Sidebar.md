@@ -3,7 +3,7 @@
 This sidebar is displayed on the GitHub Wiki section instead of the default sidebar.
 Notes for editors:
 - Ensure links don't have the file extensions (i.e., `.md`)
-- Only use first level bullets, second level bullet point don't present as links.
+- Do not use colons (':') in page titles, they don't render properly as links in the sidebar
 -->
 
 **[Home](Home)**
@@ -34,7 +34,7 @@ Notes for editors:
 **References**
 
 * API Reference
-  * [Basic Nodes API](Base-Adapters-API)
+  * [Basic Nodes API](Basic-Nodes-API)
   * [Basic Adapters API](Base-Adapters-API)
   * [Math and Logic Nodes API](Math-and-Logic-Nodes-API)
   * [Statistical Nodes API](Statistical-Nodes-API)

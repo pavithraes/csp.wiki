@@ -1,5 +1,3 @@
-# Basic Nodes
-
 ## `print`
 ```python
 csp.print(
