@@ -2,6 +2,8 @@
 
 <!-- TODO -->
 
+
+
 ## Kafka
 
 The Kafka adapter is a user adapter to stream data from a Kafka bus as a reactive time series. It leverages the [librdkafka](https://github.com/confluentinc/librdkafka) C/C++ library internally. 

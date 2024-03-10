@@ -1,5 +1,3 @@
-# Base Adapters
-
 ## `timer`
 ```python
 csp.timer(

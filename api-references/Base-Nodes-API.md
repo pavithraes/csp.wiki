@@ -266,8 +266,6 @@ csp.accum(x: ts["T"], start: "~T" = 0) -> ts["T"]
 ```
 Given a timeseries, accumulate via `+=` with starting value `start`.
 
-# Other nodes
-
 ## `exprtk`
 ```python
 csp.exprtk(
