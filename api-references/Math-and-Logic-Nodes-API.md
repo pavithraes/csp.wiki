@@ -1,6 +1,4 @@
-# Math and Logic nodes
-
-In an effort not to bloat the wiki, the following boolean and mathematical operations are available which should be self explanatory. 
+The following boolean and mathematical operations are available which should be self explanatory. 
 
 Also note that there is syntactic sugar in place when wiring a graph.
 Edges have most operators overloaded includes `+`, `-`, `*`, `/`, `**`, `>`, `>=`, `<`, `<=`, `==`, `!=`, so you can have code like `csp.const(1) + csp.const(2)` work properly.

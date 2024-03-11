@@ -1,3 +1,16 @@
+`csp.baselib` defines some generally useful adapters, which are also imported directly into the csp namespace when importing csp.
+
+These are all graph-time constructs.
+
+## TOC
+
+- [TOC](#toc)
+- [`timer`](#timer)
+- [`const`](#const)
+- [`curve`](#curve)
+- [`add_graph_output`](#add_graph_output)
+- [`feedback`](#feedback)
+
 ## `timer`
 ```python
 csp.timer(

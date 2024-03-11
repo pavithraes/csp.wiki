@@ -1,5 +1,12 @@
-# Functional Methods
 Edges in csp contain some methods to serve as syntactic sugar for stringing nodes together in a pipeline. This makes it easier to read/modify workflows and avoids the need for nested brackets.
+
+## TOC
+
+- [TOC](#toc)
+- [`apply`](#apply)
+- [`pipe`](#pipe)
+- [`run`](#run)
+- [Example of functional methods](#example-of-functional-methods)
 
 ## `apply`
 

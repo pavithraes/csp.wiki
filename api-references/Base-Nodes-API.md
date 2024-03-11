@@ -1,3 +1,42 @@
+CSP comes with some basic constructs readily available and commonly used.
+The latest set of base nodes can be found in the `csp.baselib` module. 
+
+All of the nodes noted here are imported directly into the csp namespace when importing csp.
+
+These are all graph-time constructs.
+
+## TOC
+
+- [TOC](#toc)
+- [`print`](#print)
+- [`log`](#log)
+- [`sample`](#sample)
+- [`firstN`](#firstn)
+- [`count`](#count)
+- [`delay`](#delay)
+- [`diff`](#diff)
+- [`merge`](#merge)
+- [`split`](#split)
+- [`filter`](#filter)
+- [`drop_dups`](#drop_dups)
+- [`unroll`](#unroll)
+- [`collect`](#collect)
+- [`flatten`](#flatten)
+- [`default`](#default)
+- [`gate`](#gate)
+- [`apply`](#apply)
+- [`null_ts`](#null_ts)
+- [`stop_engine`](#stop_engine)
+- [`multiplex`](#multiplex)
+- [`demultiplex`](#demultiplex)
+- [`dynamic_demultiplex`](#dynamic_demultiplex)
+- [`dynamic_collect`](#dynamic_collect)
+- [`drop_nans`](#drop_nans)
+- [`times`](#times)
+- [`times_ns`](#times_ns)
+- [`accum`](#accum)
+- [`exprtk`](#exprtk)
+
 ## `print`
 ```python
 csp.print(

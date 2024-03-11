@@ -1,8 +1,22 @@
 ## TOC
 
-<!-- TODO -->
-
-
+- [TOC](#toc)
+- [Kafka](#kafka)
+  - [API](#api)
+  - [MessageMapper](#messagemapper)
+  - [Subscribing and Publishing](#subscribing-and-publishing)
+  - [Known Issues](#known-issues)
+- [Parquet](#parquet)
+  - [ParquetReader](#parquetreader)
+    - [API](#api-1)
+    - [Subscription](#subscription)
+  - [ParquetWriter](#parquetwriter)
+    - [Construction](#construction)
+    - [Publishing](#publishing)
+- [DBReader](#dbreader)
+  - [TimeAccessor](#timeaccessor)
+- [Symphony](#symphony)
+- [Slack](#slack)
 
 ## Kafka
 
