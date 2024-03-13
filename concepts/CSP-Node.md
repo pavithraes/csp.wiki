@@ -1,6 +1,6 @@
-## TOC
+## Table of Contents
 
-- [TOC](#toc)
+- [Table of Contents](#table-of-contents)
 - [Anatomy of a `csp.node`](#anatomy-of-a-cspnode)
 - [Basket inputs](#basket-inputs)
 - [**Node Outputs**](#node-outputs)

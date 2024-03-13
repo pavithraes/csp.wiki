@@ -2,7 +2,8 @@ When writing csp code there will be runtime components in the form of `csp.node`
 
 It is important to understand that `csp.graph` components will only be executed once at application startup in order to construct the graph.
 Once the graph is constructed, `csp.graph` code is no longer needed.
-Once the graph is run, only inputs, csp.nodes and outputs will be active as data flows through the graph, driven by input ticks.
+Once the graph is run, only inputs, `csp.node`s and outputs will be active as data flows through the graph, driven by input ticks.
+
 For example, this is a simple bit of graph code:
 
 ```python

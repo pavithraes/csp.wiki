@@ -3,9 +3,9 @@ The `csp.profiler` library allows users to time cycle/node executions during a 
 
 One can use these metrics to identify bottlenecks/inefficiencies in their graphs.
 
-## TOC
+## Table of Contents
 
-- [TOC](#toc)
+- [Table of Contents](#table-of-contents)
 - [Profiling a real-time csp.graph](#profiling-a-real-time-cspgraph)
 - [Saving raw profiling data to a file](#saving-raw-profiling-data-to-a-file)
 - [graph\_info: build-time information](#graph_info-build-time-information)

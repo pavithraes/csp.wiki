@@ -1,6 +1,9 @@
-## TOC
+> [!WARNING]
+> This page is a work in progress.
 
-- [TOC](#toc)
+## Table of Contents
+
+- [Table of Contents](#table-of-contents)
 - [Terms](#terms)
   - [Event streaming](#event-streaming)
   - [Real-time streaming data](#real-time-streaming-data)

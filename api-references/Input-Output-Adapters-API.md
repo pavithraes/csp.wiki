@@ -1,6 +1,6 @@
-## TOC
+## Table of Contents
 
-- [TOC](#toc)
+- [Table of Contents](#table-of-contents)
 - [Kafka](#kafka)
   - [API](#api)
   - [MessageMapper](#messagemapper)

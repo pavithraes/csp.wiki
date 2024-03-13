@@ -1,10 +1,9 @@
 <!--
-
 This sidebar is displayed on the GitHub Wiki section instead of the default sidebar.
 Notes for editors:
 - Ensure links don't have the file extensions (i.e., `.md`)
 - Do not use colons (':') in page titles, they don't render properly as links in the sidebar
-- Use filename without the filepath
+- Use only the filenames in this page (without the filepath and file extension)
 -->
 
 **[Home](Home)**
@@ -12,22 +11,22 @@ Notes for editors:
 **Get Started (Tutorials)**
 
 * [Installation](Installation)
-* [First steps](Basics)
-* TBD
+* [First steps](First-Steps)
+
+<!-- Add more pages whn ready -->
 
 **Concepts**
 
 * [CSP Node](CSP-Node)
 * [CSP Graph](CSP-Graph)
 * [Historical Data](Historical-Data)
-* [Running Modes](Running-Modes)
+* [Execution Modes](Execution-Modes)
 * [Adapters](Adapters)
-* TBD
 
 **How-to guides**
 
 * [Use Statistical Nodes](Use-Statistical-Nodes)
-* Use Adapters
+* Use Adapters (coming soon)
 * [Add Cycles in Graphs](Add-Cycles-in-Graphs)
 * [Create Dynamic Graphs](Create-Dynamic-Graphs)
 * [Write Adapters](Write-IO-Adapters)
@@ -41,13 +40,13 @@ Notes for editors:
   * [Math and Logic Nodes API](Math-and-Logic-Nodes-API)
   * [Statistical Nodes API](Statistical-Nodes-API)
   * [Functional Methods API](Functional-Methods-API)
-  * [Adapters (Kafka, Parquet, DBReader) API](Adapters-API)
-  * [Dynamic API](Dynamic-API)
-  * [Random TS Generators API](Random-TS-Generators-API)
-  * [Profiler API](Profile-API)
+  * [Adapters (Kafka, Parquet, DBReader) API](Input-Output-Adapters-API)
+  * [Random Time Series Generators API](Random-Time-Series-Generators-API)
+  * * [`csp.dynamic` API](csp.dynamic-API)
+  * [`csp.profiler` API](csp.profiler-API)
 * [Examples](Examples)
 * [Glossary of Terms](Glosarry)
-* [Release Notes](Release-Notes)
+* [Release Notes](https://github.com/Point72/csp/releases)
 
 **Developer Guide**
 

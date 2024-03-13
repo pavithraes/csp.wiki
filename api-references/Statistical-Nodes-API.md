@@ -2,7 +2,7 @@ This page contains the documentation for the `csp.stats`  libary. The
 `stats`  library contains functions to calculate statistics on time
 series data over rolling windows.
 
-## TOC
+## Table of Contents
 
 1.  **Base Statistics**
     1. [count](#count): counts the number of data ticks within a given interval

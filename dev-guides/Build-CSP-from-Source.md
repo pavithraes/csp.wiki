@@ -1,5 +1,34 @@
 `csp` is written in Python and C++ with Python and C++ build dependencies. While prebuilt wheels are provided for end users, it is also straightforward to build `csp` from either the Python [source distribution](https://packaging.python.org/en/latest/specifications/source-distribution-format/) or the GitHub repository.
 
+## Table of Contents
+
+- [Table of Contents](#table-of-contents)
+- [Make commands](#make-commands)
+- [Prerequisites](#prerequisites)
+- [Building with Conda on Linux](#building-with-conda-on-linux)
+  - [Install conda](#install-conda)
+  - [Clone](#clone)
+  - [Install build dependencies](#install-build-dependencies)
+  - [Build](#build)
+- [Building with a system package manager](#building-with-a-system-package-manager)
+  - [Clone](#clone-1)
+  - [Install build dependencies](#install-build-dependencies-1)
+    - [Linux](#linux)
+    - [MacOS](#macos)
+  - [Install Python dependencies](#install-python-dependencies)
+  - [Build](#build-1)
+    - [Building on `macOS`](#building-on-macos)
+    - [Building on `aarch64` Linux](#building-on-aarch64-linux)
+- [Lint and Autoformat](#lint-and-autoformat)
+- [Testing](#testing)
+- [Troubleshooting](#troubleshooting)
+  - [MacOS](#macos-1)
+    - [vcpkg install failed](#vcpkg-install-failed)
+    - [Building thrift:arm64-osx/thrift:x64-osx failed](#building-thriftarm64-osxthriftx64-osx-failed)
+    - [CMake was unable to find a build program corresponding to "Unix Makefiles".](#cmake-was-unable-to-find-a-build-program-corresponding-to-unix-makefiles)
+
+## Make commands
+
 As a convenience, `csp` uses a `Makefile` for commonly used commands. You can print the main available commands by running `make` with no arguments
 
 ```bash
@@ -12,33 +41,6 @@ install                        install library
 lint                           run lints
 test                           run the tests
 ```
-
-## TOC
-
-- [TOC](#toc)
-- [Prerequisites](#prerequisites)
-- [Building with Conda on Linux](#building-with-conda-on-linux)
-  - [Install conda](#install-conda)
-  - [Clone](#clone)
-  - [Install build dependencies](#install-build-dependencies)
-- [Build](#build)
-- [Building with a system package manager](#building-with-a-system-package-manager)
-  - [Clone](#clone-1)
-  - [Install build dependencies](#install-build-dependencies-1)
-    - [Linux](#linux)
-    - [MacOS](#macos)
-  - [Install Python dependencies](#install-python-dependencies)
-  - [Build](#build-1)
-    - [Building on `macOS`](#building-on-macos)
-    - [Building on `aarch64` Linux](#building-on-aarch64-linux)
-- [Lint and Autoformat](#lint-and-autoformat)
-- [Testing](#testing)
-- [Contributing](#contributing)
-- [Troubleshooting](#troubleshooting)
-  - [MacOS](#macos-1)
-    - [vcpkg install failed](#vcpkg-install-failed)
-    - [Building thrift:arm64-osx/thrift:x64-osx failed](#building-thriftarm64-osxthriftx64-osx-failed)
-    - [CMake was unable to find a build program corresponding to "Unix Makefiles".](#cmake-was-unable-to-find-a-build-program-corresponding-to-unix-makefiles)
 
 ## Prerequisites
 
@@ -95,7 +97,7 @@ mamba env create -n csp -f dev-environment.yml
 conda activate csp
 ```
 
-## Build
+### Build
 ```bash
 make build
 
@@ -334,14 +336,6 @@ CSP_TEST_KAFKA=1 make test
 There are a few test flags available:
 - **`CSP_TEST_KAFKA`**
 - **`CSP_TEST_SKIP_EXAMPLES`**: skip tests of examples folder
-
-##  Contributing
-After developing a change locally, ensure that both lints and tests pass. Commits should be squashed into logical units, and all commits must be signed (e.g. with the `-s` git flag). `csp` requires [Developer Certificate of Origin](https://en.wikipedia.org/wiki/Developer_Certificate_of_Origin) for all contributions.
-
-If your work is still in-progress, open a [draft pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests#draft-pull-requests). Otherwise, open a normal pull request. It might take a few days for a maintainer to review and provide feedback, so please be patient. If a maintainer asks for changes, please make said changes and squash your commits if necessary. If everything looks good to go, a maintainer will approve and merge your changes for inclusion in the next release.
-
-Please note that non substantive changes, large changes without prior discussion, etc, are not accepted and pull requests may be closed.
-
 
 ## Troubleshooting
 

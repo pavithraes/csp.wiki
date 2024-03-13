@@ -1,8 +1,8 @@
 Edges in csp contain some methods to serve as syntactic sugar for stringing nodes together in a pipeline. This makes it easier to read/modify workflows and avoids the need for nested brackets.
 
-## TOC
+## Table of Contents
 
-- [TOC](#toc)
+- [Table of Contents](#table-of-contents)
 - [`apply`](#apply)
 - [`pipe`](#pipe)
 - [`run`](#run)

@@ -1,6 +1,6 @@
-## TOC
+## Table of Contents
 
-- [TOC](#toc)
+- [Table of Contents](#table-of-contents)
 - [Historical Buffers](#historical-buffers)
 - [Historical Range Access](#historical-range-access)
 

@@ -1,6 +1,6 @@
-## TOC
+## Table of Contents
 
-- [TOC](#toc)
+- [Table of Contents](#table-of-contents)
 - [Introduction](#introduction)
 - [Working with a single-valued time series](#working-with-a-single-valued-time-series)
 - [Working with a NumPy time series](#working-with-a-numpy-time-series)

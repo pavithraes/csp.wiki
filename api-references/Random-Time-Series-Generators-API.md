@@ -1,8 +1,8 @@
 The module `csp.random` contains a few nodes (contributions welcome) to help simulate stochastic processes to assist with testing, examples and demos.
 
-## TOC
+## Table of Contents
 
-- [TOC](#toc)
+- [Table of Contents](#table-of-contents)
 - [Arrival Processes](#arrival-processes)
 - [Random Noise](#random-noise)
 - [Diffusion Processes](#diffusion-processes)

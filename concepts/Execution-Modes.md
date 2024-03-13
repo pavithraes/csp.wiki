@@ -6,7 +6,15 @@ All inputs in simulation are driven off the provided timestamped data of its inp
 In realtime mode, the engine runs in wallclock time as of "now".
 Realtime engines can get data from realtime adapters which source data on separate threads and pass them through to the engine (ie think of activeMQ events happening on an activeMQ thread and being passed along to the engine in "realtime").
 
-Since engines can run in both simulated and realtime mode, users should **always** use **`csp.now()`** to get the current time in csp.nodes
+Since engines can run in both simulated and realtime mode, users should **always** use **`csp.now()`** to get the current time in `csp.node`s.
+
+## Table of Contents
+
+- [Table of Contents](#table-of-contents)
+- [Simulation Mode](#simulation-mode)
+- [Realtime Mode](#realtime-mode)
+- [csp.PushMode](#csppushmode)
+- [Realtime Group Event Synchronization](#realtime-group-event-synchronization)
 
 ## Simulation Mode
 

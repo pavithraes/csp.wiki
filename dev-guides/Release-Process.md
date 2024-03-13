@@ -1,6 +1,6 @@
-## TOC
+## Table of Contents
 
-- [TOC](#toc)
+- [Table of Contents](#table-of-contents)
 - [Doing a "normal" release](#doing-a-normal-release)
   - [Choosing a version number](#choosing-a-version-number)
   - [Preparing and tagging a release](#preparing-and-tagging-a-release)

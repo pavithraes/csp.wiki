@@ -5,9 +5,9 @@ All of the nodes noted here are imported directly into the csp namespace when im
 
 These are all graph-time constructs.
 
-## TOC
+## Table of Contents
 
-- [TOC](#toc)
+- [Table of Contents](#table-of-contents)
 - [`print`](#print)
 - [`log`](#log)
 - [`sample`](#sample)

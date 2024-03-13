@@ -1,6 +1,6 @@
-## TOC
+## Table of Contents
 
-- [TOC](#toc)
+- [Table of Contents](#table-of-contents)
 - [Anatomy of a `csp.graph`](#anatomy-of-a-cspgraph)
 - [Graph Propagation and Single-dispatch](#graph-propagation-and-single-dispatch)
 - [Graph Pruning](#graph-pruning)

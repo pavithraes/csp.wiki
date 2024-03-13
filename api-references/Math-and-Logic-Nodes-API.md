@@ -4,7 +4,7 @@ Also note that there is syntactic sugar in place when wiring a graph.
 Edges have most operators overloaded includes `+`, `-`, `*`, `/`, `**`, `>`, `>=`, `<`, `<=`, `==`, `!=`, so you can have code like `csp.const(1) + csp.const(2)` work properly.
 Right hand side values will also automatically be upgraded to `csp.const(<value>)` if its detected that its not an edge, so something like `x = csp.const(1) + 2` will work as well.
 
-## TOC
+## Table of Contents
 
 1. Binary logical operators
 - **`csp.not_(ts[bool]) → ts[bool]`**
