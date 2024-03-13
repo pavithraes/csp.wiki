@@ -2,9 +2,9 @@
 
 These are all graph-time constructs.
 
-## TOC
+## Table of Contents
 
-- [TOC](#toc)
+- [Table of Contents](#table-of-contents)
 - [`timer`](#timer)
 - [`const`](#const)
 - [`curve`](#curve)

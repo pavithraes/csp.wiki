@@ -22,6 +22,7 @@ Notes for editors:
 * [Historical Data](Historical-Data)
 * [Execution Modes](Execution-Modes)
 * [Adapters](Adapters)
+* [Caching](Caching)
 
 **How-to guides**
 
@@ -36,13 +37,14 @@ Notes for editors:
 
 * API Reference
   * [Base Nodes API](Base-Nodes-API)
-  * [Generic Adapters API](Generic-Adapters-API)
+  * [Base Adapters API](Base-Adapters-API)
   * [Math and Logic Nodes API](Math-and-Logic-Nodes-API)
   * [Statistical Nodes API](Statistical-Nodes-API)
   * [Functional Methods API](Functional-Methods-API)
   * [Adapters (Kafka, Parquet, DBReader) API](Input-Output-Adapters-API)
   * [Random Time Series Generators API](Random-Time-Series-Generators-API)
-  * * [`csp.dynamic` API](csp.dynamic-API)
+  * [`csp.Struct` API.md](csp.Struct-API)
+  * [`csp.dynamic` API](csp.dynamic-API)
   * [`csp.profiler` API](csp.profiler-API)
 * [Examples](Examples)
 * [Glossary of Terms](Glosarry)
