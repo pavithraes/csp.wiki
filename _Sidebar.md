@@ -30,7 +30,10 @@ Notes for editors:
 - Use Adapters (coming soon)
 - [Add Cycles in Graphs](Add-Cycles-in-Graphs)
 - [Create Dynamic Graphs](Create-Dynamic-Graphs)
-- [Write Adapters](Write-IO-Adapters)
+- Write Adapters:
+  - [Write Historical Input Adapters](Wri0te-Historical-Input-Adapters)
+  - [Write Realtime Input Adapters](Write-Realtime-Input-Adapters)
+  - [Write Output Adapters](Write-Output-Adapters)
 - [Profile CSP Code](Profile-CSP-Code)
 
 **References**
@@ -48,7 +51,6 @@ Notes for editors:
   - [`csp.profiler` API](csp.profiler-API)
 - [Examples](Examples)
 - [Glossary of Terms](Glosarry)
-- [Release Notes](https://github.com/Point72/csp/releases)
 
 **Developer Guide**
 
