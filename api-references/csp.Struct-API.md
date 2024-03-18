@@ -1,5 +1,3 @@
-<!-- Note: The first two sections need to be moved to the get-started section when ready. -->
-
 `csp.Struct` is a native, first-class `csp` type that should be used for struct-like data ( key, values ). `csp.Struct` is implemented as a high performant C++ object and `csp` C++ adapters are able to create / access them efficiently from C++.
 
 In general its recommended to use `csp.Struct` for any object-like data required on your timeseries rather than plain old python object unless there is good reason not to.
