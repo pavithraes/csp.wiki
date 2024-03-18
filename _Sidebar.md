@@ -31,7 +31,7 @@ Notes for editors:
 - [Add Cycles in Graphs](Add-Cycles-in-Graphs)
 - [Create Dynamic Graphs](Create-Dynamic-Graphs)
 - Write Adapters:
-  - [Write Historical Input Adapters](Wri0te-Historical-Input-Adapters)
+  - [Write Historical Input Adapters](Write-Historical-Input-Adapters)
   - [Write Realtime Input Adapters](Write-Realtime-Input-Adapters)
   - [Write Output Adapters](Write-Output-Adapters)
 - [Profile CSP Code](Profile-CSP-Code)
