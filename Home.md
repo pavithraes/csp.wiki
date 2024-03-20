@@ -24,12 +24,13 @@ CSP (Composable Stream Processing) is a library for high-performance real-time e
 - Learn to extend CSP with [adapters](Adapters)
 <!-- - Check out the [examples](Examples) for various CSP features and use cases -->
 
-Tip: Find relevant docs with GitHub’s search function, use `repo:Point72/csp type:wiki <search terms>` to search the documentation Wiki Pages.
+> \[!TIP\]
+> Find relevant docs with GitHub’s search function, use `repo:Point72/csp type:wiki <search terms>` to search the documentation Wiki Pages.
 
 ## Community
 
-- [Contribution guidelines](Contribute): Learn to contribute to CSP
-- [Roadmap]: See what the development team is excited about
+- [Contribute](Contribute) to CSP and help improve the project
+- Read about future plans in the [project roadmap](Roadmap)
 
 ## License
 
