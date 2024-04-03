@@ -19,7 +19,7 @@ Notes for editors:
 
 - [CSP Node](CSP-Node)
 - [CSP Graph](CSP-Graph)
-- [Historical Data](Historical-Data)
+- [Historical Buffers](Historical-Buffers)
 - [Execution Modes](Execution-Modes)
 - [Adapters](Adapters)
 - [Caching](Caching)
@@ -50,7 +50,7 @@ Notes for editors:
   - [`csp.dynamic` API](csp.dynamic-API)
   - [`csp.profiler` API](csp.profiler-API)
 - [Examples](Examples)
-- [Glossary of Terms](Glosarry)
+- [Glossary of Terms](Glossary)
 
 **Developer Guide**
 

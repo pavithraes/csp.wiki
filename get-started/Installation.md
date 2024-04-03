@@ -1,17 +1,20 @@
 ## `pip`
 
-We ship binary wheels to install `csp`  on MacOS and Linux via `pip`:
+We ship binary wheels to install CSP on MacOS and Linux via `pip`:
 
 ```bash
 pip install csp
 ```
 
-## `conda` (coming soon)
+## `conda`
 
-We plan to create conda packages on conda-forge and ship binaries for Windows in
-the near future.
+CSP is available on `conda` for Linux and Mac:
+
+```bash
+conda install csp -c conda-forge
+```
 
 ## Source installation
 
-For other platforms, follow the instructions to [build `csp` from
+For other platforms, follow the instructions to [build CSP from
 source](Build-CSP-from-Source).
