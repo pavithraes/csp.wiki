@@ -78,7 +78,7 @@ development environment.
 > The following steps assume you have a personal fork of csp.
 > If you are working from the main `Point72/csp` repo, use `origin`
 > instead of `upstream` in the git commands. Specifically,
-> ` git pull origin main --tags` in the step 1,
+> `git pull origin main --tags` in the step 1,
 > and `git push origin main --follow-tags` in step 7.
 
 1. Ensure your local clone of `csp` is synced up with GitHub, including
